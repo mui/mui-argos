@@ -18,7 +18,7 @@
     "@graphql-codegen/client-preset": "^1.2.1",
     "@heroicons/react": "^2.0.13",
     "@primer/octicons-react": "^17.9.0",
-    "@sentry/browser": "^7.23.0",
+    "@sentry/browser": "^7.119.1",
     "@tanstack/react-virtual": "^3.0.0-beta.23",
     "@types/react": "^18.0.25",
     "@types/react-dom": "^18.0.9",
